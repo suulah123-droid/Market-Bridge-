@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Bridge - Farmers</title>
+
+    <style>
+        * {
+            text-decoration: none;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .navbar {                          /* this section here affects the nav bar*/
+            background-color: #1D8603;
+            font-family: 'Courier New', Courier, monospace;
+            padding: 15px 20px;
+        }
+
+        .navdiv {                          /* this one is all about the postioning and spacing within the navbar */
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+
+        .logo a {
+            font-size: 35px;
+            font-weight: 600;
+            color: #F7F8F7;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            display: inline-block;
+            margin-right: 25px;
+        }
+
+        li a {
+            color: #2b2a2a;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        li a:hover {
+            color: #FFFF00;
+        }
+
+        li a:active {
+            background-color: #008000;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        body {                                /* here affects the background image on this page*/
+            background-image: url("bimage.jpeg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            color: #FFFFFF;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+        }
+
+        h1, h2, p {                           /* this section deals with the colour of the text*/
+            color: #f9f6f6;
+            text-align: center;
+            margin: 20px auto;
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+
+        h2 {
+            font-size: 28px;
+        }
+
+        img {
+            display: block;
+            margin: 15px auto;
+            border-radius: 8px;
+        }
+
+        hr {
+            border: 1px solid #FFFFFF80;
+            margin: 30px auto;
+            width: 80%;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #FFFFFF99;                 /* it's faded white */
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="logo">
+                <img src="images/weblogo.png" alt="Market Bridge Logo">
+                <a href="homepage.html">Market Bridge</a>
+            </div>
+            
+            <ul>
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="farmers.html">Farmer</a></li>
+                <li><a href="prices.html">Prices</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <h1>Our registered farmers</h1>
+    <p>Here are some Farmers ready to sell:</p>
+
+    <!-- Farmer 1 -->
+    <h2>Farmer 1 - John Mukasa</h2>
+    <img src="public  1/farmer 1.jpeg" alt="Farmer John Mukasa" width="150">
+    <p><strong>Location:</strong> Mpigi District</p>
+    <p><strong>Product:</strong> Matooke, Beans</p>
+    <p><strong>Phone:</strong> 0776987654</p>
+    <hr>
+
+    <!-- Farmer 2 -->
+    <h2>Farmer 2 - Kyeyune Andrew</h2>
+    <img src="public  1/farmer 2.jpeg" alt="Farmer Kyeyune Andrew" width="150">
+    <p><strong>Location:</strong> Masaka</p>
+    <p><strong>Product:</strong> Irish Potatoes, Onions</p>
+    <p><strong>Phone:</strong> 07760395284</p>
+    <hr>
+
+    <!-- Farmer 3 -->
+    <h2>Farmer 3 - Nabbale Jovia</h2>
+    <img src="public  1/farmer 3.jpeg" alt="Farmer Nabbale Jovia" width="150">
+    <p><strong>Location:</strong> Masaka</p>
+    <p><strong>Product:</strong> Matooke</p>
+    <p><strong>Phone:</strong> 0757234958</p>
+    <hr>
+
+    <!-- Farmer 4 -->
+    <h2>Farmer 4 - Dungu Simon</h2>
+    <img src="public  1/farmer 4.jpeg" alt="Dungu Simon" width="150">
+    <p><strong>Location:</strong> Mukono</p>
+    <p><strong>Product:</strong> Maize, Sweet Potatoes</p>
+    <p><strong>Phone:</strong> 0704568123</p>
+    <hr>
+
+    <footer>
+        <p>MarketBridge &copy; 2025. All rights reserved</p>
+    </footer>
+
+</body>
+</html>

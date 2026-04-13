@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">                    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Market Bridge</title>              <!-- Title shown in browser tab -->
+
+    <style>
+        /* CSS Rules - Styles for the whole page */
+        * {
+            text-decoration: none;            /* Removes underline from all links */
+            margin: 0;                        /* Removes default spacing outside elements */
+            padding: 0;                       /* Removes default spacing inside elements */
+            box-sizing: border-box;           /* Makes width/height include padding and border */
+        }
+
+        .navbar {
+            background-color: #1D8603;        /* Green background for navbar */
+            font-family: 'Courier New', Courier, monospace;  /* Font style */
+            padding: 15px 30px;               /* Space inside the navbar */
+        }
+
+        .navdiv {
+            display: flex;                    /* Places items in a row */
+            align-items: center;              /* Vertically centers items */
+            justify-content: space-between;   /* Pushes logo left and menu right */
+        }
+
+        .logo {
+            display: flex;                    /* Keeps logo image and text together */
+            align-items: center;              /* Vertically centers logo parts */
+            gap: 20px;                       /* Space between image and text */
+        }
+
+        .logo img {
+            height: 50px;                     /* Sets logo image height */
+            width: auto;                      /* Keeps original width ratio */
+        }
+
+        .logo a {
+            font-size: 35px;                  /* Big text size for logo */
+            font-weight: 600;                 /* Makes text bold */
+            color: #F7F8F7;                   /* Light white color */
+        }
+
+        ul {
+            list-style: none;                 /* Removes bullet points from list */
+        }
+
+        li {
+            display: inline-block;            /* Makes menu items sit side by side */
+            margin-right: 25px;               /* Space between menu items */
+        }
+
+        li a {
+            color: #FFFFFF;                   /* White text color */
+            font-size: 18px;                  /* Text size */
+            font-weight: bold;                /* Bold text */
+        }
+
+        li a:hover {
+            color: #FFFF00;                   /* Yellow color when mouse hovers */
+        }
+
+        li a:active {
+            background-color: #008000;        /* Dark green when clicked */
+            padding: 5px 10px;                /* Adds space around text */
+            border-radius: 5px;               /* Rounded corners */
+        }
+
+        body {
+            background-image: url("bimage.jpg");/* Sets background picture */
+            background-repeat: no-repeat;     /* Picture appears only once */
+            background-size: cover;           /* Picture fills entire screen */
+            background-position: center;      /* Centers the background image */
+            min-height: 170vh;                /* Makes page at least full screen height */
+            color: #FFFFFF;                   /* Default text color is white */
+            font-family: Arial, sans-serif;   /* Default font */
+        }
+
+        h1, h2, p {
+            color: #fbfbfb;                   /* black text */
+            text-align: center;               /* Centers the text */
+            margin: 20px auto;                /* Adds space above and below */
+            max-width: 800px;                 /* Limits text width for readability */
+        }
+
+        h1 {
+            font-size: 48px;                  /* Very big heading */
+        }
+
+        h2 {
+            font-size: 32px;                  /* Big sub-heading */
+        }
+
+        hr {
+            border: 1px solid #FFFFFF80;      /* Light white line */
+            margin: 30px auto;                /* Space around the line */
+            width: 80%;                       /* Line takes 80% of width */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="logo">
+                <img src="public  1/weblogo.png">  <!-- Logo image -->
+                <a href="homepage.html">     Market Bridge</a>          <!-- Logo text link -->
+            </div>
+            
+            <ul>
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="farmers.html">Farmer</a></li>
+                <li><a href="prices.html">Prices</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <hr>
+
+    <h1>Welcome to Market Bridge</h1>
+    <p>This website connects farmers and buyers in Uganda.</p>
+    <p>Farmers can register and buyers can easily find them and see current prices.</p>
+
+    <h2>How it works</h2>
+    <p>
+        1. Farmers register their products, contact information and location.<br>
+        2. Both farmers and buyers check prices to know how different products are selling.
+    </p>
+
+</body>
+</html>
